@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>โปรแกรมวิเคราะห์ลูกเต๋า 3 ลูก (เวอร์ชันไร้กราฟ-ความเร็วสูง)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            background-color: #f4f7f6;
+            padding: 30px 10px;
+            color: #333;
+        }
+        .container {
+            background: white;
+            max-width: 450px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        h2 { margin-bottom: 5px; color: #2c3e50; }
+        .setup-section {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 1px solid #e9ecef;
+        }
+        .input-group {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        input[type="number"] {
+            width: 60px;
+            padding: 10px;
+            font-size: 1.2rem;
+            text-align: center;
+            border: 2px solid #ced4da;
+            border-radius: 8px;
+        }
+        .stats-box {
+            font-size: 1rem;
+            color: #495057;
+            margin: 15px 0;
+            line-height: 1.6;
+            text-align: left;
+            background: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #007bff;
+        }
+        .dice-area {
+            display: flex;
+            justify-content: space-around;
+            margin: 25px 0;
+        }
+        .dice {
+            font-size: 4rem;
+            background: #e9ecef;
+            width: 85px;
+            height: 85px;
+            line-height: 85px;
+            border-radius: 12px;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+        }
+        button {
+            padding: 12px 35px;
+            font-size: 1.2rem;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.2s;
+            width: 100%;
+        }
+        button:hover { background-color: #0056b3; }
+        .match-status {
+            margin-top: 20px;
+            padding: 12px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 8px;
+            display: none;
+        }
+        .win { background-color: #d4edda; color: #155724; }
+        .lose { background-color: #f8d7da; color: #721c24; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>🎲 วิเคราะห์และทอยลูกเต๋า 3 ลูก</h2>
+    <p style="color: #6c757d; margin-top: 0;">คำนวณสถิติแม่นยำ ตอบสนองทันใจ</p>
+    
+    <div class="setup-section">
+        <label><strong>ใส่เลขที่คุณเลือก (1 - 6):</strong></label>
+        <div class="input-group">
+            <input type="number" id="target1" min="1" max="6" value="4"
